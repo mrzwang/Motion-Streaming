@@ -1,0 +1,22 @@
+seed: 42
+device: cpu
+
+data:
+  num_samples: 512
+  num_frames: 16
+  max_objects: 2
+  feature_dim: 6
+
+model:
+  track_embed_dim: 128
+  latent_dim: 128
+  num_heads: 4
+  num_encoder_layers: 2
+  dropout: 0.1
+
+train:
+  batch_size: 16
+  lr: 0.0003
+  weight_decay: 0.0
+  epochs: 8
+  log_every: 10

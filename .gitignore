@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+checkpoints/
+data/tracks_toy/
+data/frames_toy/
+data/tracks/
+data/frames/
+outputs/
+docs/
+.pytest_cache/
+*.pt

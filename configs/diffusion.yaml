@@ -1,0 +1,33 @@
+seed: 42
+device: cuda
+smoke: false
+
+data:
+  track_dir: data/tracks
+  image_dir: data/frames
+  num_frames: 16
+  max_objects: 1
+  feature_dim: 6
+
+model:
+  model_id: runwayml/stable-diffusion-v1-5
+  track_embed_dim: 128
+  num_heads: 4
+  num_encoder_layers: 2
+  dropout: 0.1
+  condition_dropout: 0.1
+  inject_block_ids:
+    - mid_block
+
+train:
+  batch_size: 1
+  lr: 0.0001
+  weight_decay: 0.01
+  max_steps: 500
+  log_every: 10
+  image_size: 256
+  num_train_timesteps: 1000
+
+checkpoint:
+  dir: checkpoints/diffusion
+  save_every_steps: 100

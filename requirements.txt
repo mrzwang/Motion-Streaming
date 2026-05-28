@@ -1,0 +1,6 @@
+torch>=2.2.0
+torchvision>=0.17.0
+pyyaml>=6.0.1
+pillow>=10.0.0
+matplotlib>=3.8.0
+opencv-python-headless>=4.9.0

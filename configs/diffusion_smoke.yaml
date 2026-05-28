@@ -1,0 +1,33 @@
+seed: 42
+device: cpu
+smoke: true
+
+data:
+  track_dir: data/tracks_toy
+  image_dir: data/frames_toy
+  num_frames: 16
+  max_objects: 1
+  feature_dim: 6
+
+model:
+  model_id: local-smoke
+  track_embed_dim: 64
+  num_heads: 4
+  num_encoder_layers: 1
+  dropout: 0.1
+  condition_dropout: 0.1
+  inject_block_ids:
+    - mid_block
+
+train:
+  batch_size: 2
+  lr: 0.0003
+  weight_decay: 0.0
+  max_steps: 20
+  log_every: 5
+  image_size: 64
+  num_train_timesteps: 100
+
+checkpoint:
+  dir: checkpoints/diffusion_smoke
+  save_every_steps: 10
